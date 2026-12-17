@@ -1,0 +1,315 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Buena Luz | Hotel Mallorca</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Georgia, serif;
+    color: #344744;
+    background: #faf8f2;
+}
+
+/* Navigation */
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 22px 8%;
+    background: #fff;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+.logo {
+    font-size: 27px;
+    color: #b28b55;
+    letter-spacing: 3px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #344744;
+    margin-left: 25px;
+    font-size: 14px;
+}
+
+/* Startseite */
+.hero {
+    height: 600px;
+    background:
+    linear-gradient(rgba(0,0,0,0.25), rgba(0,0,0,0.3)),
+    url("https://images.unsplash.com/photo-1571896349842-33c89424de2d?auto=format&fit=crop&w=1800&q=85")
+    center/cover;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+}
+
+.hero h1 {
+    font-size: 65px;
+    letter-spacing: 7px;
+}
+
+.hero p {
+    font-size: 19px;
+    margin: 20px 0 35px;
+}
+
+.btn {
+    display: inline-block;
+    background: #b28b55;
+    color: white;
+    padding: 15px 30px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #89663c;
+}
+
+/* Allgemeine Bereiche */
+section {
+    padding: 85px 10%;
+    text-align: center;
+}
+
+h2 {
+    font-size: 35px;
+    color: #b28b55;
+    margin-bottom: 25px;
+}
+
+.description {
+    max-width: 700px;
+    margin: auto;
+    line-height: 1.8;
+    font-size: 17px;
+}
+
+/* Zimmer */
+.rooms {
+    background: #f0eee6;
+}
+
+.room-container {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+    margin-top: 40px;
+}
+
+.room {
+    background: white;
+    width: 300px;
+    padding-bottom: 25px;
+}
+
+.room img {
+    width: 100%;
+    height: 210px;
+    object-fit: cover;
+}
+
+.room h3 {
+    margin: 20px;
+    color: #b28b55;
+}
+
+.room p {
+    padding: 0 15px;
+    line-height: 1.6;
+}
+
+/* Angebote */
+.services {
+    display: flex;
+    justify-content: center;
+    gap: 45px;
+    flex-wrap: wrap;
+    margin-top: 35px;
+}
+
+.service {
+    width: 180px;
+    padding: 15px;
+}
+
+.service span {
+    font-size: 35px;
+}
+
+/* Kontakt */
+.contact {
+    background: #344744;
+    color: white;
+}
+
+.contact h2 {
+    color: #e2bd83;
+}
+
+footer {
+    text-align: center;
+    padding: 25px;
+    background: #263b38;
+    color: white;
+    font-size: 13px;
+}
+
+/* Smartphone */
+@media (max-width: 650px) {
+    nav {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav a {
+        margin: 0 7px;
+        font-size: 12px;
+    }
+
+    .hero {
+        height: 480px;
+    }
+
+    .hero h1 {
+        font-size: 38px;
+    }
+
+    section {
+        padding: 60px 6%;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- Navigation -->
+<nav>
+    <div class="logo">BUENA LUZ</div>
+    <div>
+        <a href="#inicio">Inicio</a>
+        <a href="#nosotros">Hotel</a>
+        <a href="#habitaciones">Habitaciones</a>
+        <a href="#servicios">Servicios</a>
+        <a href="#contacto">Contacto</a>
+    </div>
+</nav>
+
+<!-- Startseite -->
+<header class="hero" id="inicio">
+    <div>
+        <h1>BUENA LUZ</h1>
+        <p>Un paraíso mediterráneo en Mallorca</p>
+        <a href="#habitaciones" class="btn">
+            Descubre nuestro hotel
+        </a>
+    </div>
+</header>
+
+<!-- Über uns -->
+<section id="nosotros">
+    <h2>Bienvenidos a Buena Luz</h2>
+    <p class="description">
+        Situado en la hermosa localidad de Alcúdia,
+        nuestro hotel ofrece una experiencia única
+        junto al mar Mediterráneo. Disfruta del sol,
+        la tranquilidad y la belleza de Mallorca.
+        En Buena Luz, cada momento es especial.
+    </p>
+</section>
+
+<!-- Zimmer -->
+<section class="rooms" id="habitaciones">
+    <h2>Nuestras habitaciones</h2>
+    <p class="description">
+        Encuentra el espacio perfecto para tus vacaciones.
+    </p>
+
+    <div class="room-container">
+
+        <div class="room">
+            <img src="https://images.unsplash.com/photo-1611892440504-42a792e24d32?auto=format&fit=crop&w=700&q=80">
+            <h3>Habitación Estándar</h3>
+            <p>Una habitación cómoda y acogedora para relajarse.</p>
+        </div>
+
+        <div class="room">
+            <img src="https://images.unsplash.com/photo-1590490360182-c33d57733427?auto=format&fit=crop&w=700&q=80">
+            <h3>Habitación Deluxe</h3>
+            <p>Un espacio elegante con todas las comodidades.</p>
+        </div>
+
+        <div class="room">
+            <img src="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=700&q=80">
+            <h3>Suite Mediterránea</h3>
+            <p>Una experiencia exclusiva para unas vacaciones especiales.</p>
+        </div>
+
+    </div>
+</section>
+
+<!-- Angebote -->
+<section id="servicios">
+    <h2>Nuestros servicios</h2>
+
+    <div class="services">
+        <div class="service">
+            <span>☀️</span>
+            <h3>Piscina</h3>
+            <p>Relájate bajo el sol.</p>
+        </div>
+
+        <div class="service">
+            <span>🍽️</span>
+            <h3>Restaurante</h3>
+            <p>Disfruta de la cocina mediterránea.</p>
+        </div>
+
+        <div class="service">
+            <span>🏖️</span>
+            <h3>Playa</h3>
+            <p>Descubre las playas de Alcúdia.</p>
+        </div>
+
+        <div class="service">
+            <span>🌴</span>
+            <h3>Jardín</h3>
+            <p>Disfruta de la tranquilidad.</p>
+        </div>
+    </div>
+</section>
+
+<!-- Kontakt -->
+<section class="contact" id="contacto">
+    <h2>Contacto</h2>
+    <p>Hotel Buena Luz</p>
+    <p>Alcúdia, Mallorca, España</p>
+    <p>¡Esperamos tu visita!</p>
+    <br>
+    <a href="#inicio" class="btn">Volver arriba</a>
+</section>
+
+<footer>
+    © 2026 Hotel Buena Luz · Alcúdia, Mallorca
+</footer>
+
+</body>
+</html>
